@@ -6,18 +6,18 @@ import type {} from 'rxjs';
 import { getDatabase } from 'firebase/database';
 import { getStorage } from 'firebase/storage';
 
+const firebaseConfig = {
+	apiKey: 'AIzaSyDcptQdyKd4_E-GlG9TumCqRt3QdFklY8U',
+	authDomain: 'listo-da7af.firebaseapp.com',
+	projectId: 'listo-da7af',
+	storageBucket: 'listo-da7af.firebasestorage.app',
+	messagingSenderId: '546953945949',
+	appId: '1:546953945949:web:ad582db2f1e7d1f6c2feb4'
+};
+
 export class Firebase {
 	static instance = this;
-	private static firebaseConfig = {
-		apiKey: 'AIzaSyBZ3KUebo7OAtHJQRwEJr2VEpH1yWktahE',
-		authDomain: 'shopping-list-app-d0386.firebaseapp.com',
-		databaseURL:
-			'https://shopping-list-app-d0386-default-rtdb.asia-southeast1.firebasedatabase.app',
-		projectId: 'shopping-list-app-d0386',
-		storageBucket: 'shopping-list-app-d0386.appspot.com',
-		messagingSenderId: '302654429160',
-		appId: '1:302654429160:web:b1d02796a6b4d7fa92365d'
-	};
+	private static firebaseConfig = firebaseConfig;
 	private static _authState$?: Observable<User | null>;
 
 	static get app() {

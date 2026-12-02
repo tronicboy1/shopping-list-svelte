@@ -18,7 +18,8 @@
 		retry({ count: 5, delay: 1000 }),
 		tap({
 			error: (err) => alert(JSON.stringify(err))
-		})
+		}),
+		startWith([])
 	);
 
 	const handleNewList = () => {
