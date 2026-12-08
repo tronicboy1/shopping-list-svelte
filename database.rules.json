@@ -29,19 +29,7 @@
 					".read": "$uid === auth.uid",
 					".write": "$uid === auth.uid",
 					".validate": "newData.hasChildren(['listName'])",
-					"listName": { ".validate": "newData.isString()" },
-					"data": {
-						"$item": {
-							"item": {
-								".validate": "newData.isString() && newData.val().length <= 32 && newData.val().length > 0"
-							},
-							"priority": { ".validate": "newData.isBoolean()" },
-							"amount": { ".validate": "newData.isNumber()" },
-							"memo": { ".validate": "newData.isString() && newData.val().length < 2000" },
-							"dateAdded": { ".validate": "newData.isNumber() && newData.val() <= now" },
-							"order": { ".validate": "newData.isNumber() && newData.val() >= 0" }
-						}
-					}
+					"listName": { ".validate": "newData.isString()" }
 				}
 			},
 			"CHORES": {
